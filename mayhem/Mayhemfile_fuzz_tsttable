@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_tsttable
+cmds:
+  - cmd: /mayhem/fuzz_tsttable
+    libfuzzer: true
+    timeout: 10

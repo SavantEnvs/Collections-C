@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_deque
+cmds:
+  - cmd: /mayhem/fuzz_deque
+    libfuzzer: true
+    timeout: 10

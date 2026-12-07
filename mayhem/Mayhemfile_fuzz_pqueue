@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_pqueue
+cmds:
+  - cmd: /mayhem/fuzz_pqueue
+    libfuzzer: true
+    timeout: 10

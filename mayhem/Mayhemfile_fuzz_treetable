@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_treetable
+cmds:
+  - cmd: /mayhem/fuzz_treetable
+    libfuzzer: true
+    timeout: 10

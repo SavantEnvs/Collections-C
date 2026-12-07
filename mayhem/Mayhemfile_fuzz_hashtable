@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_hashtable
+cmds:
+  - cmd: /mayhem/fuzz_hashtable
+    libfuzzer: true
+    timeout: 10

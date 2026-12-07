@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_slist
+cmds:
+  - cmd: /mayhem/fuzz_slist
+    libfuzzer: true
+    timeout: 10

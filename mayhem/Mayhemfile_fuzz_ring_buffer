@@ -1,0 +1,6 @@
+project: savantenvs/Collections-C
+target: fuzz_ring_buffer
+cmds:
+  - cmd: /mayhem/fuzz_ring_buffer
+    libfuzzer: true
+    timeout: 10
